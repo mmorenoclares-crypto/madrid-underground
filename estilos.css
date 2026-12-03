@@ -1,0 +1,803 @@
+/* =========================
+   GENERAL
+   ========================= */
+
+body {
+    background-color: #2b2828;
+    background-image: url("img/fondo.jpg");
+    background-repeat: repeat;
+    color: white;
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+main, #principal {
+    color: white;
+    background-color: #383333;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flow-root;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+p {
+    text-align: justify;
+}
+
+img {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   CABECERA
+   ========================= */
+
+header, #cabecera {
+    background-color: black;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 4px solid darkred;
+    border-radius: 8px;
+}
+
+header h1, #cabecera h1 {
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+header h2, #cabecera h2 {
+    font-size: 24px;
+}
+
+
+/* =========================
+   MENÚ DE NAVEGACIÓN
+   ========================= */
+
+#menu {
+    background-color: #333333;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    width: 100%;
+    border: 1px solid darkred;
+    box-sizing: border-box;
+}
+
+#menu a {
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+    font-weight: bold;
+    margin: 0 5px;
+    transition: color 0.3s,
+                background-color 0.3s;
+}
+
+#menu a:link {
+    color: white;
+}
+
+#menu a:visited {
+    color: white;
+}
+
+#menu a:hover {
+    color: yellow;
+    background-color: black;
+    border-radius: 5px;
+}
+
+#menu a:active {
+    color: red;
+}
+
+#menu a:focus {
+    outline: 2px solid yellow;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   COLUMNAS
+   ========================= */
+
+section {
+    margin-left: 28%;
+}
+
+aside {
+    background-color: #e0e0e0;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 3px 3px 8px black;
+    transition: transform 0.3s;
+    float: left;
+    width: 25%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+aside h2 {
+    color: darkred;
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+aside h3 {
+    color: darkred;
+    font-size: 20px;
+}
+
+aside p {
+    color: black;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+aside ul {
+    padding-left: 25px;
+}
+
+aside li {
+    color: black;
+    margin-bottom: 8px;
+}
+
+aside a {
+    color: darkred;
+    text-decoration: none;
+}
+
+aside a:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+aside:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   ARTÍCULOS
+   ========================= */
+
+article, .article {
+    padding: 15px;
+    background-color: lightgray;
+    color: black;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    line-height: 1.6;
+    border: 2px solid darkred;
+    display: flow-root;
+    overflow-wrap: break-word;
+    transition: transform 0.3s,
+                background-color 0.3s,
+                color 0.3s;
+}
+
+article h2, .article h2 {
+    color: darkred;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+article h3, .article h3 {
+    color: darkred;
+    font-size: 20px;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid darkred;
+    padding-bottom: 5px;
+}
+
+article p, .article p {
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    color: #333333;
+}
+
+article li, .article li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+article hr {
+    border: 0;
+    height: 2px;
+    background-color: darkred;
+    margin: 20px 0;
+    clear: both;
+}
+
+article:hover, .article:hover {
+    transform: translateY(-3px);
+    background-color: #383333;
+    color: white;
+}
+
+article:hover h2,
+article:hover h3,
+.article:hover h2,
+.article:hover h3 {
+    color: yellow;
+}
+
+article:hover p,
+.article:hover p {
+    color: white;
+}
+
+article img, .article img {
+    max-width: 100%;
+    height: auto;
+}
+
+article a, .article a {
+    color: darkred;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+article:hover a,
+.article:hover a {
+    color: white;
+}
+
+article a:hover,
+.article a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+article a:focus,
+.article a:focus {
+    outline: 2px solid darkred;
+    outline-offset: 3px;
+}
+
+article:hover a:focus,
+.article:hover a:focus {
+    outline-color: yellow;
+}
+
+
+/* =========================
+   LISTA DE DEFINICIONES
+   ========================= */
+
+dt {
+    color: darkred;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+article:hover dt,
+.article:hover dt {
+    color: yellow;
+}
+
+
+/* =========================
+   CONTENIDO DESTACADO
+   ========================= */
+
+.destacado {
+    font-weight: bold;
+    border-left: 3px solid darkred;
+    padding-left: 10px;
+}
+
+article:hover .destacado,
+.article:hover .destacado {
+    border-left-color: yellow;
+}
+
+
+/* =========================
+   IMÁGENES DEL INICIO
+   ========================= */
+
+.imagen-muelle {
+    float: left;
+    width: 200px;
+    height: auto;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    transition: opacity 0.3s;
+}
+
+.imagen-muelle:hover {
+    opacity: 0.8;
+}
+
+.imagen-derecha {
+    float: right;
+    width: 200px;
+    height: auto;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    transition: opacity 0.3s;
+}
+
+.imagen-derecha:hover {
+    opacity: 0.8;
+}
+
+
+/* =========================
+   IMÁGENES DEL CATÁLOGO
+   ========================= */
+
+.imagen-artista {
+    width: 150px;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin: 15px;
+    transition: opacity 0.3s,
+                transform 0.3s;
+}
+
+.imagen-artista:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   TABLAS
+   ========================= */
+
+table {
+    width: 100%;
+    margin-bottom: 10px;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    padding: 10px;
+    font-weight: bold;
+    color: black;
+}
+
+th, td {
+    border: 1px solid darkred;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: darkred;
+    color: yellow;
+}
+
+td {
+    color: black;
+}
+
+td[colspan] {
+    font-weight: bold;
+    text-align: center;
+}
+
+td[rowspan] {
+    vertical-align: middle;
+}
+
+article:hover caption {
+    color: white;
+}
+
+article:hover table td {
+    color: white;
+}
+
+article:hover table th {
+    color: white;
+}
+
+tbody tr:hover {
+    background-color: #c4c4c4;
+}
+
+article:hover tbody tr:hover {
+    background-color: #454545;
+}
+
+article table td:hover {
+    background-color: #555555;
+    color: yellow;
+}
+
+article pre {
+    color: black;
+    padding: 10px;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+article:hover pre {
+    color: white;
+}
+
+
+/* =========================
+   GALERÍA
+   ========================= */
+
+.imagen-galeria {
+    width: 100%;
+    max-width: 450px;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: block;
+    margin: 15px auto;
+    transition: opacity 0.3s,
+                transform 0.3s;
+}
+
+.imagen-galeria:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+
+/* =========================
+   AUDIO Y VÍDEO
+   ========================= */
+
+audio, video {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 20px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+video {
+    height: auto;
+}
+
+
+/* =========================
+   FORMULARIO
+   ========================= */
+
+#formulario-reserva {
+    background-color: #383333;
+    color: white;
+    padding: 25px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px black;
+    box-sizing: border-box;
+}
+
+#formulario-reserva input[type="text"],
+#formulario-reserva input[type="password"],
+#formulario-reserva input[type="email"],
+#formulario-reserva input[type="url"],
+#formulario-reserva input[type="date"],
+#formulario-reserva input[type="number"],
+#formulario-reserva select,
+#formulario-reserva textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #222222;
+    color: white;
+    border: 1px solid darkred;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+#formulario-reserva input::placeholder,
+#formulario-reserva textarea::placeholder {
+    color: #bfbfbf;
+}
+
+#formulario-reserva label {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+}
+
+#formulario-reserva p {
+    color: white;
+    font-weight: bold;
+}
+
+#formulario-reserva input:focus,
+#formulario-reserva select:focus,
+#formulario-reserva textarea:focus {
+    outline: 2px solid yellow;
+    box-shadow: 0 0 8px darkred;
+}
+
+#formulario-reserva input[type="submit"],
+#formulario-reserva input[type="reset"] {
+    background-color: darkred;
+    color: white;
+    padding: 12px 25px;
+    border: 2px solid darkred;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    margin-right: 10px;
+    max-width: 100%;
+    transition: background-color 0.3s,
+                color 0.3s,
+                transform 0.3s;
+}
+
+#formulario-reserva input[type="reset"] {
+    background-color: #222222;
+}
+
+#formulario-reserva input[type="submit"]:hover,
+#formulario-reserva input[type="reset"]:hover {
+    background-color: black;
+    color: yellow;
+    transform: translateY(-3px);
+}
+
+#formulario-reserva input[type="radio"],
+#formulario-reserva input[type="checkbox"] {
+    accent-color: darkred;
+    margin-right: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+#formulario-reserva input[type="range"] {
+    accent-color: darkred;
+    width: 100%;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+#formulario-reserva input[type="color"] {
+    width: 60px;
+    height: 35px;
+    background-color: #222222;
+    border: 2px solid darkred;
+    border-radius: 5px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#formulario-reserva textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#formulario-reserva input[type="date"] {
+    color-scheme: dark;
+}
+
+
+/* =========================
+   AUTOR XHTML
+   ========================= */
+
+.section {
+    margin: 0;
+}
+
+#principal h2 {
+    color: darkred;
+    font-size: 24px;
+}
+
+#principal .article:hover h2 {
+    color: yellow;
+}
+
+
+/* =========================
+   MANTENIMIENTO
+   ========================= */
+
+.seccion-mantenimiento {
+    margin-left: 0;
+    width: 100%;
+}
+
+.aviso-mantenimiento {
+    background-color: white;
+    color: black;
+    text-align: center;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 40px;
+    border: 2px solid darkred;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.aviso-mantenimiento h2 {
+    color: darkred;
+    font-size: 28px;
+}
+
+.aviso-mantenimiento p {
+    color: black;
+    text-align: center;
+}
+
+.aviso-mantenimiento:hover {
+    background-color: #383333;
+    color: white;
+}
+
+.aviso-mantenimiento:hover h2 {
+    color: yellow;
+}
+
+.aviso-mantenimiento:hover p {
+    color: white;
+}
+
+.aviso-mantenimiento a {
+    display: inline-block;
+    background-color: darkred;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.aviso-mantenimiento a:hover {
+    background-color: black;
+    color: yellow;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+   ========================= */
+
+footer, #pie {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    margin: 5px;
+    clear: both;
+    border-top: 3px solid darkred;
+    border-radius: 8px;
+    box-shadow: 3px 3px 8px black;
+    font-family: Arial, sans-serif;
+}
+
+footer p, #pie p {
+    text-align: center;
+}
+
+footer a, #pie a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+footer a:hover, #pie a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+footer a:focus, #pie a:focus {
+    outline: 2px solid yellow;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   ADAPTACIÓN A PANTALLAS
+   PEQUEÑAS
+   ========================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 10px;
+    }
+
+    main, #principal {
+        padding: 15px;
+    }
+
+    aside {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+
+    section {
+        margin-left: 0;
+    }
+
+    header h1, #cabecera h1 {
+        font-size: 26px;
+    }
+
+    #menu a {
+        margin: 3px;
+        padding: 8px;
+    }
+
+    article, .article {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    .imagen-muelle,
+    .imagen-derecha {
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+
+    .imagen-galeria {
+        height: auto;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 5px;
+    }
+
+    #formulario-reserva {
+        padding: 15px;
+    }
+
+    .aviso-mantenimiento {
+        padding: 20px;
+    }
+
+}

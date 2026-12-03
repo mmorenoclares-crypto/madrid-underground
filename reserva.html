@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Manuel Moreno">
+    <meta name="description" content="Reserva de sesiones de grabación de Madrid Underground.">
+    <title>Madrid Underground - Reserva</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- CABECERA DE LA PÁGINA -->
+
+    <header id="inicio">
+        <h1>MADRID UNDERGROUND</h1>
+        <h2>Reserva tu sesión</h2>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav id="menu" aria-label="Menú principal">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="galeria.html">Galería</a>
+        <a href="reserva.html">Reserva</a>
+        <a href="autor.xhtml">Autor</a>
+        <a href="mantenimiento.html">Eventos</a>
+    </nav>
+
+    <main>
+
+        <!-- COLUMNA LATERAL -->
+
+        <aside>
+
+            <h2>Reserva tu estudio</h2>
+
+            <p>
+                Graba tus canciones y desarrolla tus proyectos musicales con Madrid Underground.
+            </p>
+
+            <h3>Nuestros servicios</h3>
+
+            <ul>
+                <li>Grabación de voces</li>
+                <li>Producción musical</li>
+                <li>Mezcla y masterización</li>
+                <li>Creación de instrumentales</li>
+            </ul>
+
+            <h3>Horario</h3>
+
+            <p>De lunes a sábado.</p>
+            <p>De 10:00 a 21:00.</p>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+
+        <section>
+
+            <article>
+
+                <h2>Formulario de reserva</h2>
+
+                <p>
+                    Completa los siguientes datos para reservar tu sesión de grabación.
+                </p>
+
+                <p>
+                    Formulario de demostración académica. Utiliza datos ficticios.
+                </p>
+
+                <!-- FORMULARIO DE RESERVA -->
+
+                <form id="formulario-reserva" action="enviar.html" method="post">
+
+                    <!-- DATOS DEL ARTISTA -->
+
+                    <label for="nombre">Nombre del artista:</label>
+                    <input type="text"
+                           id="nombre"
+                           name="nombre"
+                           size="30"
+                           maxlength="50"
+                           placeholder="Introduce tu AKA"
+                           required
+                           autofocus>
+                    <br>
+
+                    <label for="contrasena">Contraseña:</label>
+                    <input type="password"
+                           id="contrasena"
+                           name="contrasena"
+                           placeholder="Introduce una contraseña ficticia"
+                           autocomplete="new-password">
+                    <br>
+
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Introduce tu correo"
+                           required>
+                    <br>
+
+                    <label for="enlace">Perfil musical:</label>
+                    <input type="url"
+                           id="enlace"
+                           name="enlace"
+                           placeholder="https://...">
+                    <br>
+
+                    <!-- CONFIGURACIÓN DE LA RESERVA -->
+
+                    <label for="fecha">Fecha de reserva:</label>
+                    <input type="date"
+                           id="fecha"
+                           name="fecha"
+                           required>
+                    <br>
+
+                    <label for="horas">Horas de grabación:</label>
+                    <input type="number"
+                           id="horas"
+                           name="horas"
+                           min="1"
+                           max="8"
+                           step="1"
+                           value="1"
+                           required>
+                    <br>
+
+                    <label for="color">Color de iluminación del estudio:</label>
+                    <input type="color"
+                           id="color"
+                           name="color"
+                           value="#8b0000">
+                    <br>
+
+                    <label for="volumen">Volumen de los auriculares:</label>
+                    <input type="range"
+                           id="volumen"
+                           name="volumen"
+                           min="0"
+                           max="100"
+                           step="10"
+                           value="50">
+                    <br>
+
+                    <!-- SELECCIÓN DEL SERVICIO -->
+
+                    <label for="servicio">Servicio de grabación:</label>
+
+                    <select id="servicio" name="servicio">
+                        <option value="grabacion">Grabación de voces</option>
+                        <option value="produccion">Producción musical</option>
+                        <option value="mezcla">Mezcla y masterización</option>
+                        <option value="instrumental">Creación de instrumentales</option>
+                        <option value="completo">Sesión completa</option>
+                    </select>
+                    <br>
+
+                    <!-- SELECCIÓN DEL TURNO -->
+
+                    <p>Turno de grabación:</p>
+
+                    <input type="radio"
+                           id="manana"
+                           name="turno"
+                           value="manana"
+                           checked>
+                    <label for="manana">Mañana</label>
+                    <br>
+
+                    <input type="radio"
+                           id="tarde"
+                           name="turno"
+                           value="tarde">
+                    <label for="tarde">Tarde</label>
+                    <br>
+
+                    <input type="radio"
+                           id="noche"
+                           name="turno"
+                           value="noche">
+                    <label for="noche">Noche</label>
+                    <br>
+
+                    <!-- OPCIONES ADICIONALES -->
+
+                    <p>Opciones adicionales:</p>
+
+                    <input type="checkbox"
+                           id="copia"
+                           name="copia"
+                           value="si">
+                    <label for="copia">
+                        Recibir una copia de la grabación
+                    </label>
+                    <br>
+
+                    <input type="checkbox"
+                           id="condiciones"
+                           name="condiciones"
+                           value="si"
+                           required>
+                    <label for="condiciones">
+                        Acepto las condiciones
+                    </label>
+                    <br>
+
+                    <!-- COMENTARIOS ADICIONALES -->
+
+                    <label for="comentarios">Comentarios adicionales:</label>
+                    <br>
+
+                    <textarea id="comentarios"
+                              name="comentarios"
+                              rows="5"
+                              cols="40"
+                              placeholder="Cuéntanos qué necesitas para tu sesión de grabación"></textarea>
+                    <br>
+
+                    <!-- BOTONES DEL FORMULARIO -->
+
+                    <input type="submit" value="Reservar sesión">
+                    <input type="reset" value="Limpiar formulario">
+
+                </form>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer aria-label="Pie de página">
+
+        <p>Práctica 2 · AWEB · 1º SMR</p>
+        <p>© 2026 - Autor: Manuel Moreno</p>
+        <a href="#inicio">Volver arriba</a>
+
+    </footer>
+
+</body>
+</html>
